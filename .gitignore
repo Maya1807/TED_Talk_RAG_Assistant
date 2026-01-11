@@ -1,0 +1,50 @@
+# Vercel
+.vercel
+
+# Environment variables (contains API keys)
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.venv/
+.Python
+
+# Data files (large)
+data/ted_talks_en.csv
+data/chunks_production.json
+data/chunks.json
+
+# Docs
+docs/
+
+# Cache
+cache/
+
+# Experiments
+experiments/
+
+# Server files
+server.log
+server.pid
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+CLAUDE.md
+
+# Assignment PDF (not needed in repo)
+Individual Assignment.pdf
+*.pdf

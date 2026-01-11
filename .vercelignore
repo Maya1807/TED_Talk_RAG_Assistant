@@ -1,0 +1,51 @@
+# Data files (not needed in production - these are large!)
+data/
+data/**
+*.csv
+
+# Cache directory
+cache/
+cache/**
+__pycache__/
+**/__pycache__/
+
+# Virtual environment (LARGE - must exclude)
+venv/
+venv/**
+env/
+env/**
+.venv/
+.venv/**
+
+# Local development files
+*.log
+*.pid
+server.log
+server.pid
+
+# Test and experiment files
+run_experiment.py
+scripts/
+scripts/**
+local_server.py
+tests/
+tests/**
+
+# Git and environment
+.git/
+.git/**
+.env
+.DS_Store
+
+# Documentation
+docs/
+docs/**
+*.pdf
+*.md
+
+# Experiments
+experiments/
+experiments/**
+
+# Ignore vercel config folder (already linked)
+.vercel/
